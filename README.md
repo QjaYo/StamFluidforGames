@@ -2,8 +2,12 @@
 
 ## Final Result
 
-<video src="https://github.com/user-attachments/assets/9bf8548f-3d90-4114-8bea-f7657e95985d"></video>
+[![Chimney smoke simulation](./assets/final-result.webp)](./assets/final-result.mp4)
+
+[View full video (MP4)](./assets/final-result.mp4)
 
 ## Diffusion & Advection
 
-<video src="https://github.com/user-attachments/assets/bf59221b-087e-45bd-8e2f-dceb6cd5277a"></video>
+[![Fluid diffusion and advection](./assets/diffusion-advection.webp)](./assets/diffusion-advection.mov)
+
+[View full video (MOV)](./assets/diffusion-advection.mov)
